@@ -1,0 +1,23 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Rohit
+Roll Number:2601730235
+Date: Fri Nov 27 16:16:36 UTC 2026
+
+----- CPU INFORMATION -----
+CPU Model:                              Intel(R) Core(TM) 5 210H
+CPU Cores: 12
+
+----- MEMORY INFORMATION -----
+Total Memory: 11Gi
+Used Memory: 547Mi
+
+----- TOP 3 PROCESSES BY CPU -----
+    PID COMMAND         %CPU
+      1 systemd          0.0
+     94 systemd-udevd    0.0
+   1229 wsl-pro-service  0.0
+
+======================================
+Report generated successfully.
