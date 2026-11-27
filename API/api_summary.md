@@ -18,6 +18,14 @@ jq '{name: .name, repos: .public_repos, followers: .followers, joined: .created_
 
 ## 4. JSONPlaceholder API
 JSONPlaceholder is a free fake REST API used for testing.
+### Explanation of jq Fields
+
+- `name`: Displays the GitHub user's name.
+- `repos`: Displays the total number of public repositories.
+- `followers`: Displays the number of followers.
+- `joined`: Displays the date and time when the GitHub account was created.
+
+The jq filter extracts these four fields from the GitHub profile JSON response.
 
 Command used:
 ```bash
