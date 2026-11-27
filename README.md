@@ -22,4 +22,4 @@ I am Rohit, a B.Tech CSE (AI & ML) student at K.R. Mangalam University.
 ## Profiles
 
 - GitHub: https://github.com/rohitsaini8
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/rohit-saini-a21739423/)
