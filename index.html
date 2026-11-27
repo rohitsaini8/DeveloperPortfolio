@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohit Saini | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7f8;
+            color: #263445;
+            line-height: 1.7;
+        }
+
+        nav {
+            background: #102a43;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: #5eead4;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #5eead4;
+        }
+
+        .hero {
+            background: #102a43;
+            color: white;
+            padding: 100px 10%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 span {
+            color: #5eead4;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 18px;
+            margin: 8px 0;
+        }
+
+        .hero .subtitle {
+            margin-top: 20px;
+            font-size: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 11px 25px;
+            background: #5eead4;
+            color: #102a43;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 55px auto;
+            padding: 0 25px;
+        }
+
+        .section-title {
+            color: #102a43;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .about, .project-card {
+            background: white;
+            padding: 28px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 5px 18px rgba(16, 42, 67, 0.06);
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            background: white;
+            border: 1px solid #d5e5e3;
+            padding: 15px 22px;
+            border-radius: 8px;
+            color: #146b65;
+            font-weight: bold;
+        }
+
+        .project-card h3 {
+            color: #146b65;
+            margin-bottom: 10px;
+        }
+
+        .project-card a {
+            display: inline-block;
+            margin-top: 15px;
+            color: #087e8b;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .project-card a:hover {
+            text-decoration: underline;
+        }
+
+        .contact {
+            background: #e5f3f1;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .contact a {
+            color: #087e8b;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact p {
+            margin: 8px 0;
+        }
+
+        footer {
+            background: #102a43;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 22px;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .hero {
+                padding: 75px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>Rohit Saini</h2>
+
+        <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>Hello, I'm <span>Rohit Saini</span></h1>
+
+        <p>B.Tech CSE (AI & ML) Student</p>
+        <p>K.R. Mangalam University | Batch 2025–2030</p>
+
+        <p class="subtitle">
+            Exploring Technology, Programming and Artificial Intelligence.
+        </p>
+
+        <a href="#projects" class="btn">Explore My Work</a>
+    </div>
+
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about">
+            <p>
+                I am a Computer Science and Engineering student specialising
+                in Artificial Intelligence and Machine Learning at
+                K.R. Mangalam University. I am interested in programming,
+                technology and problem-solving. Currently, I am developing
+                my skills in Python, Linux, Git and Web Development.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill">Python</div>
+            <div class="skill">Bash</div>
+            <div class="skill">Linux</div>
+            <div class="skill">Git</div>
+            <div class="skill">GitHub</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">REST APIs</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title">Featured Project</h2>
+
+        <div class="project-card">
+            <h3>DeveloperPortfolio</h3>
+
+            <p>
+                An academic capstone project demonstrating Linux commands,
+                Bash scripting, Git and GitHub workflows, REST API interaction
+                and portfolio website development.
+            </p>
+
+            <a href="https://github.com/rohitsaini8/DeveloperPortfolio"
+               target="_blank">
+                View Project on GitHub →
+            </a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact">
+            <p>
+                GitHub:
+                <a href="https://github.com/rohitsaini8" target="_blank">
+                    Visit GitHub Profile
+                </a>
+            </p>
+
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/in/rohit-saini-a21739423/"
+                   target="_blank">
+                    Visit LinkedIn Profile
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Rohit Saini | Personal Portfolio</p>
+        <p>Built with HTML and CSS</p>
+    </footer>
+
+</body>
+</html>
